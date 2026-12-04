@@ -270,6 +270,28 @@ function microphone(b: Builder): Omit<Model, 'group'> {
   return { yaw: 0 }
 }
 
+function calendar(b: Builder): Omit<Model, 'group'> {
+  // A desk calendar, leaning back a little: a black stand, two rings on top,
+  // and the white page of the month, with its days as small black squares.
+  const tilt = new THREE.Group()
+  tilt.rotation.x = -0.18
+  b.group.add(tilt)
+  b.add(roundedBox(2.1, 1.9, 0.16, 0.05), 'black', [0, 0.95, 0], [0, 0, 0], tilt)
+  b.add(new THREE.PlaneGeometry(1.86, 1.36), 'white', [0, 0.82, 0.082], [0, 0, 0], tilt)
+  const cell = 0.17
+  for (let row = 0; row < 5; row++) {
+    for (let column = 0; column < 7; column++) {
+      if (row === 4 && column > 2) continue
+      b.add(new THREE.BoxGeometry(cell, cell, 0.01), 'black', [-0.75 + column * 0.25, 1.32 - row * 0.25, 0.087], [0, 0, 0], tilt)
+    }
+  }
+  for (const side of [-1, 1]) {
+    b.add(new THREE.TorusGeometry(0.12, 0.035, 14, 32), 'black', [side * 0.55, 1.92, 0], [0, Math.PI / 2, 0], tilt)
+  }
+  b.add(roundedBox(2.2, 0.08, 0.7, 0.03), 'black', [0, 0.04, -0.1])
+  return { yaw: -0.25 }
+}
+
 const builders: Record<ShapeName, (b: Builder) => Omit<Model, 'group'>> = {
   laptop,
   headphones,
@@ -280,6 +302,7 @@ const builders: Record<ShapeName, (b: Builder) => Omit<Model, 'group'>> = {
   pin,
   book,
   microphone,
+  calendar,
 }
 
 /** Builds a model, centered on the vertical axis, standing on y = 0. */

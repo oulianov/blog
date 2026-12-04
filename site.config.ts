@@ -55,6 +55,7 @@ export type ShapeName =
   | 'pin' // white dot
   | 'book' // white pages
   | 'microphone' // white ring
+  | 'calendar' // white page
 
 // The model of each page, by slug ("" is the home page). A page can pick
 // another one with `shape:` in its front matter.
@@ -68,4 +69,5 @@ export const shapeBySlug: Record<string, ShapeName> = {
   optimization: 'pin',
   nlp: 'book',
   podcasts: 'microphone',
+  periods_day: 'calendar',
 }

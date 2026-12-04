@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" role="img" aria-labelledby="t d">
+<title id="t">How periods.day stores three periods in a link</title>
+<desc id="d">Three periods: October 5th to 9th, November 2nd to 6th and December 1st to 4th, 2026. periods.day stores their shape: the first one starts on October 5th, 2026 (3 bytes) and lasts 5 days, the next one comes 24 days later and lasts 5 days, the last one 25 days later and lasts 4 days (1 byte each). With 6 bytes of version and settings first, that's 14 bytes, and 19 characters of link: #cycle=AwAAAAAC3JgBBRgFGQQ.</desc>
+<rect width="640" height="450" fill="#27262b"/>
+<g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13">
+<text x="24" y="24" fill="#e6e1e8" font-weight="600">Three periods on your calendar</text>
+<text x="616" y="24" fill="#a9a4ab" text-anchor="end">61 days</text>
+<rect x="24.8" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="34.5" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="44.2" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="53.9" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="63.6" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="73.3" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="83.0" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="92.7" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="102.4" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="112.1" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="121.8" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="131.5" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="141.2" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="150.9" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="160.6" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="170.3" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="180.0" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="189.7" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="199.4" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="209.1" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="218.8" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="228.6" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="238.3" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="248.0" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="257.7" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="267.4" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="277.1" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="286.8" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="296.5" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="306.2" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="315.9" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="325.6" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="335.3" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="345.0" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="354.7" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="364.4" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="374.1" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="383.8" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="393.5" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="403.2" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="412.9" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="422.7" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="432.4" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="442.1" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="451.8" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="461.5" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="471.2" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="480.9" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="490.6" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="500.3" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="510.0" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="519.7" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="529.4" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="539.1" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="548.8" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="558.5" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="568.2" y="54" width="8.2" height="24" rx="2" fill="#3a393f"/>
+<rect x="577.9" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="587.6" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="597.3" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<rect x="607.0" y="54" width="8.2" height="24" rx="2" fill="#ea4f9b"/>
+<text x="24" y="48" fill="#a9a4ab" font-size="11">Oct 5</text>
+<text x="295.7377049180328" y="48" fill="#a9a4ab" font-size="11">Nov 2</text>
+<text x="577.1803278688525" y="48" fill="#a9a4ab" font-size="11">Dec 1</text>
+<rect x="24.0" y="80" width="2.0" height="3" fill="#1d9ad9"/>
+<path d="M25.0 83 C25.0 118, 70.0 110, 70.0 138" fill="none" stroke="#1d9ad9" stroke-width="1.5"/>
+<rect x="24.0" y="138" width="92.0" height="58" rx="6" fill="none" stroke="#1d9ad9" stroke-width="1.5"/>
+<text x="70" y="155" fill="#a9a4ab" font-size="11" text-anchor="middle">Starts</text>
+<text x="70" y="173" fill="#1d9ad9" font-weight="600" text-anchor="middle">Oct 5</text>
+<text x="70" y="188" fill="#a9a4ab" font-size="11" text-anchor="middle">day 9,774</text>
+<line x1="70.0" y1="196" x2="70.0" y2="220" stroke="#1d9ad9" stroke-width="1.5"/>
+<rect x="10.0" y="220" width="38" height="24" rx="4" fill="#3a393f"/>
+<text x="29.0" y="236.5" fill="#1d9ad9" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0xdc</text>
+<rect x="51.0" y="220" width="38" height="24" rx="4" fill="#3a393f"/>
+<text x="70.0" y="236.5" fill="#1d9ad9" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x98</text>
+<rect x="92.0" y="220" width="38" height="24" rx="4" fill="#3a393f"/>
+<text x="111.0" y="236.5" fill="#1d9ad9" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x01</text>
+<text x="70" y="260" fill="#a9a4ab" font-size="11" text-anchor="middle">3 bytes</text>
+<rect x="24.0" y="80" width="48.5" height="3" fill="#ea4f9b"/>
+<path d="M48.3 83 C48.3 118, 170.0 110, 170.0 138" fill="none" stroke="#ea4f9b" stroke-width="1.5"/>
+<rect x="124.0" y="138" width="92.0" height="58" rx="6" fill="none" stroke="#ea4f9b" stroke-width="1.5"/>
+<text x="170" y="155" fill="#a9a4ab" font-size="11" text-anchor="middle">Lasts</text>
+<text x="170" y="173" fill="#ea4f9b" font-weight="600" text-anchor="middle">5 days</text>
+<text x="170" y="188" fill="#a9a4ab" font-size="11" text-anchor="middle">a run</text>
+<line x1="170.0" y1="196" x2="170.0" y2="220" stroke="#ea4f9b" stroke-width="1.5"/>
+<rect x="151.0" y="220" width="38" height="24" rx="4" fill="#3a393f"/>
+<text x="170.0" y="236.5" fill="#ea4f9b" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x05</text>
+<text x="170" y="260" fill="#a9a4ab" font-size="11" text-anchor="middle">1 byte</text>
+<rect x="72.5" y="80" width="223.2" height="3" fill="#fbb02a"/>
+<path d="M184.1 83 C184.1 118, 270.0 110, 270.0 138" fill="none" stroke="#fbb02a" stroke-width="1.5"/>
+<rect x="224.0" y="138" width="92.0" height="58" rx="6" fill="none" stroke="#fbb02a" stroke-width="1.5"/>
+<text x="270" y="155" fill="#a9a4ab" font-size="11" text-anchor="middle">Then</text>
+<text x="270" y="173" fill="#fbb02a" font-weight="600" text-anchor="middle">24 days</text>
+<text x="270" y="188" fill="#a9a4ab" font-size="11" text-anchor="middle">the gap</text>
+<line x1="270.0" y1="196" x2="270.0" y2="220" stroke="#fbb02a" stroke-width="1.5"/>
+<rect x="251.0" y="220" width="38" height="24" rx="4" fill="#3a393f"/>
+<text x="270.0" y="236.5" fill="#fbb02a" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x18</text>
+<text x="270" y="260" fill="#a9a4ab" font-size="11" text-anchor="middle">1 byte</text>
+<rect x="295.7" y="80" width="48.5" height="3" fill="#ea4f9b"/>
+<path d="M320.0 83 C320.0 118, 370.0 110, 370.0 138" fill="none" stroke="#ea4f9b" stroke-width="1.5"/>
+<rect x="324.0" y="138" width="92.0" height="58" rx="6" fill="none" stroke="#ea4f9b" stroke-width="1.5"/>
+<text x="370" y="155" fill="#a9a4ab" font-size="11" text-anchor="middle">Lasts</text>
+<text x="370" y="173" fill="#ea4f9b" font-weight="600" text-anchor="middle">5 days</text>
+<text x="370" y="188" fill="#a9a4ab" font-size="11" text-anchor="middle">a run</text>
+<line x1="370.0" y1="196" x2="370.0" y2="220" stroke="#ea4f9b" stroke-width="1.5"/>
+<rect x="351.0" y="220" width="38" height="24" rx="4" fill="#3a393f"/>
+<text x="370.0" y="236.5" fill="#ea4f9b" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x05</text>
+<text x="370" y="260" fill="#a9a4ab" font-size="11" text-anchor="middle">1 byte</text>
+<rect x="344.3" y="80" width="232.9" height="3" fill="#fbb02a"/>
+<path d="M460.7 83 C460.7 118, 470.0 110, 470.0 138" fill="none" stroke="#fbb02a" stroke-width="1.5"/>
+<rect x="424.0" y="138" width="92.0" height="58" rx="6" fill="none" stroke="#fbb02a" stroke-width="1.5"/>
+<text x="470" y="155" fill="#a9a4ab" font-size="11" text-anchor="middle">Then</text>
+<text x="470" y="173" fill="#fbb02a" font-weight="600" text-anchor="middle">25 days</text>
+<text x="470" y="188" fill="#a9a4ab" font-size="11" text-anchor="middle">the gap</text>
+<line x1="470.0" y1="196" x2="470.0" y2="220" stroke="#fbb02a" stroke-width="1.5"/>
+<rect x="451.0" y="220" width="38" height="24" rx="4" fill="#3a393f"/>
+<text x="470.0" y="236.5" fill="#fbb02a" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x19</text>
+<text x="470" y="260" fill="#a9a4ab" font-size="11" text-anchor="middle">1 byte</text>
+<rect x="577.2" y="80" width="38.8" height="3" fill="#ea4f9b"/>
+<path d="M596.6 83 C596.6 118, 570.0 110, 570.0 138" fill="none" stroke="#ea4f9b" stroke-width="1.5"/>
+<rect x="524.0" y="138" width="92.0" height="58" rx="6" fill="none" stroke="#ea4f9b" stroke-width="1.5"/>
+<text x="570" y="155" fill="#a9a4ab" font-size="11" text-anchor="middle">Lasts</text>
+<text x="570" y="173" fill="#ea4f9b" font-weight="600" text-anchor="middle">4 days</text>
+<text x="570" y="188" fill="#a9a4ab" font-size="11" text-anchor="middle">a run</text>
+<line x1="570.0" y1="196" x2="570.0" y2="220" stroke="#ea4f9b" stroke-width="1.5"/>
+<rect x="551.0" y="220" width="38" height="24" rx="4" fill="#3a393f"/>
+<text x="570.0" y="236.5" fill="#ea4f9b" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x04</text>
+<text x="570" y="260" fill="#a9a4ab" font-size="11" text-anchor="middle">1 byte</text>
+<text x="24" y="320" fill="#e6e1e8" font-weight="600">The whole link</text>
+<text x="616" y="320" fill="#a9a4ab" text-anchor="end">14 bytes</text>
+<rect x="24.0" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="43.3" y="352.5" fill="#a9a4ab" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x03</text>
+<rect x="66.6" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="85.9" y="352.5" fill="#a9a4ab" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x00</text>
+<rect x="109.1" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="128.4" y="352.5" fill="#a9a4ab" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x00</text>
+<rect x="151.7" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="171.0" y="352.5" fill="#a9a4ab" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x00</text>
+<rect x="194.3" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="213.6" y="352.5" fill="#a9a4ab" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x00</text>
+<rect x="236.9" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="256.1" y="352.5" fill="#a9a4ab" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x02</text>
+<rect x="279.4" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="298.7" y="352.5" fill="#1d9ad9" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0xdc</text>
+<rect x="322.0" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="341.3" y="352.5" fill="#1d9ad9" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x98</text>
+<rect x="364.6" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="383.9" y="352.5" fill="#1d9ad9" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x01</text>
+<rect x="407.1" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="426.4" y="352.5" fill="#ea4f9b" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x05</text>
+<rect x="449.7" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="469.0" y="352.5" fill="#fbb02a" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x18</text>
+<rect x="492.3" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="511.6" y="352.5" fill="#ea4f9b" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x05</text>
+<rect x="534.9" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="554.1" y="352.5" fill="#fbb02a" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x19</text>
+<rect x="577.4" y="336" width="38.6" height="24" rx="4" fill="#3a393f"/>
+<text x="596.7" y="352.5" fill="#ea4f9b" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="11" text-anchor="middle">0x04</text>
+<path d="M24.0 366 v4 H62.6 v-4" fill="none" stroke="#a9a4ab" stroke-width="1"/>
+<text x="43.285714285714285" y="384" fill="#a9a4ab" font-size="11" text-anchor="middle">version</text>
+<path d="M66.6 366 v4 H232.9 v-4" fill="none" stroke="#a9a4ab" stroke-width="1"/>
+<text x="149.7142857142857" y="384" fill="#a9a4ab" font-size="11" text-anchor="middle">goal and 3 settings</text>
+<text x="149.7142857142857" y="398" fill="#a9a4ab" font-size="11" text-anchor="middle">0 = automatic</text>
+<path d="M236.9 366 v4 H275.4 v-4" fill="none" stroke="#a9a4ab" stroke-width="1"/>
+<text x="256.1428571428571" y="384" fill="#a9a4ab" font-size="11" text-anchor="middle">format</text>
+<text x="256.1428571428571" y="398" fill="#a9a4ab" font-size="11" text-anchor="middle">2 = runs</text>
+<path d="M279.4 366 v4 H616.0 v-4" fill="none" stroke="#a9a4ab" stroke-width="1"/>
+<text x="447.7142857142857" y="384" fill="#a9a4ab" font-size="11" text-anchor="middle">the numbers above</text>
+<text x="24" y="432" fill="#a9a4ab">In Base64url:</text>
+<text x="116" y="432" fill="#e6e1e8" font-family="ui-monospace, SF Mono, Menlo, Consolas, monospace" font-size="15">#cycle=<tspan fill="#ea4f9b" font-weight="600">AwAAAAAC3JgBBRgFGQQ</tspan></text>
+<text x="616" y="432" fill="#a9a4ab" text-anchor="end">19 characters</text>
+</g>
+</svg>
